@@ -1,5 +1,19 @@
-.pTag{
-    flex: 1;
-    border: 1px solid black;
-    text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: "Inter", sans-serif;
+}
+
+:root{
+    /*Font Size*/
+    --fontSize-sm: .75rem;
+    /*---------*/
+
+    /*Font Color*/
+    --fontColor-light: rgb(255, 241, 230);
+    --fontColor-grey: #9b8c7c;
 }
