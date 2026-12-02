@@ -1,0 +1,17 @@
+
+
+a{
+    font-size: var(--fontSize-2xl);
+}
+
+.temoll{
+    text-decoration: none;
+    color: var(--fontColor-light);
+    font-family: "Instrument Serif", serif;
+}
+
+.dur{
+    font-family: "Instrument Serif", serif;
+    color: var(--fontColor-orange);
+    font-style: italic;
+}
