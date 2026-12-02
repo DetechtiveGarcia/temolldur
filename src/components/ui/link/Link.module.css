@@ -1,0 +1,8 @@
+.a {
+  display: inline-block;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: "Inter";
+  font-size: var(--fontSize-sm);
+  letter-spacing: 2.5px;
+}
