@@ -1,16 +1,23 @@
-import styles from './App.module.css'
-import { Flex } from "./components/layout/flex"
-import { Text } from "./components/ui/typography/text"
+import "./App.module.css";
+import { Link } from "./components/ui/link";
+import { Logo } from "./components/ui/logo";
+import { Flex } from "./components/layout/flex";
 
 function App() {
-
-
   return (
-    <Flex>
-      <Text as="p" className={styles.pTag}>Hej</Text>
-      <Text as="p" className={styles.pTag}>Hej</Text>
-    </Flex>
-  )
+    <header>
+      <div>
+        <Logo />
+        <nav>
+          <Link href="" label="lyssna" />
+          <Link href="" label="diskografi" />
+          <Link href="" label="om mig" />
+          <Link href="" label="tjänster" />
+        </nav>
+        <button>Boka</button>
+      </div>
+    </header>
+  );
 }
 
-export default App
+export default App;
