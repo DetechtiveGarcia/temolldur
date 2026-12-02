@@ -1,0 +1,20 @@
+@property --size {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.rippleText {
+  --x: 50%;
+  --y: 50%;
+
+  background-image: radial-gradient(
+    circle at var(--x) var(--y),
+    var(--ripple-color, var(--fontColor-light)) calc(var(--size) / 2),
+    var(--base-color, var(--fontColor-grey)) calc(var(--size) / 2)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: --size 0.45s ease;
+}
