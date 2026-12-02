@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 html {
   scroll-behavior: smooth;
@@ -6,14 +6,35 @@ html {
 
 body{
   font-family: "Inter", sans-serif;
+  background: black;
 }
+
+header{
+    display: flex;
+    justify-content: center;
+    div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex: 1;
+      max-width: 1200px;
+    }
+    nav{
+      display: flex;
+      gap: 1.5rem;
+    }
+}
+
+
 
 :root{
     /*Font Size*/
     --fontSize-sm: .75rem;
+    --fontSize-2xl: 1.5rem;
     /*---------*/
 
     /*Font Color*/
+    --fontColor-orange: lab(71.4961% 33.6324 64.9062);
     --fontColor-light: rgb(255, 241, 230);
     --fontColor-grey: #9b8c7c;
 }
