@@ -1,53 +1,56 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
-
-
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
 html {
   scroll-behavior: smooth;
 }
 
-body{
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
   font-family: "Inter", sans-serif;
   background: black;
 }
 
-header{
+header {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(17 10 1 / 70%);
+  backdrop-filter: blur(10px) saturate(150%);
+  padding: 0 2rem;
+  height: 3rem;
+  position: fixed;
+  width: 100%;
+  div {
     display: flex;
-    justify-content: center;
-    background: rgb(32, 16, 1);
-    height: 3rem;
-    padding: 0 2rem;
-    transition: 1s;
-    div {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex: 1;
-      max-width: 1200px;
-    }
-    nav{
-      display: flex;
-      gap: 1.5rem;
-    }
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+    max-width: 1200px;
+  }
+  nav {
+    display: flex;
+    gap: 1.5rem;
+  }
 }
 
-@media (width >= 1250px){
-  header{
+@media (width >= 1250px) {
+  header {
     padding: 0;
   }
 }
 
+:root {
+  /*Font Size*/
+  --fontSize-sm: 0.75rem;
+  --fontSize-2xl: 1.5rem;
+  /*---------*/
 
-
-:root{
-    /*Font Size*/
-    --fontSize-sm: .75rem;
-    --fontSize-2xl: 1.5rem;
-    /*---------*/
-
-    /*Font Color*/
-    --fontColor-orange: lab(71.4961% 33.6324 64.9062);
-    --fontColor-light: rgb(255, 241, 230);
-    --fontColor-grey: #9b8c7c;
+  /*Font Color*/
+  --fontColor-orange: lab(71.4961% 33.6324 64.9062);
+  --fontColor-light: rgb(255, 241, 230);
+  --fontColor-grey: #9b8c7c;
 }
