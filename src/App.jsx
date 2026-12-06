@@ -8,6 +8,7 @@ import {
   DiscographySection,
   AboutMeSection,
   ServicesSection,
+  BookingsListSection,
   CalendarSection,
 } from "@/components/sections";
 
@@ -33,6 +34,7 @@ function App() {
         <DiscographySection />
         <AboutMeSection />
         <ServicesSection />
+        <BookingsListSection/>
         <CalendarSection />
       </main>
     </>
