@@ -18,7 +18,10 @@ export const WithValue = {
     args: { field: { ...mockField, value: 'Miguel' } }
 };
 
-export const WithErrorOnOrOfFocus = {
+export const WithError = {
     args: { field: { ...mockField, error: 'Obligatoriskt fält' } }
 };
 
+export const WithLongError = {
+    args: { field: { ...mockField, error: 'Lorem ipsum dolor sit amet consectetur adipiscing elit culpa do. Voluptate amet odio eu consequat velit in id, ea adipiscing. Laborum amet commodo do odio pariatur laborum dolore reprehenderit, at eiusmod veniam irure. Ad accusamus ipsum amet enim mollit iusto est sit irure excepteur, sunt labore. Eiusmod magna ex tempor aute eu proident quis, irure vero nulla lorem. Exercitation at tempor cupidatat dolore occaecat eiusmod. Veniam amet ullamco aliquip in ea dolor fugiat accusamus, anim do.' } }
+}
