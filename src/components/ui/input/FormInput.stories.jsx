@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { FormInput } from ".";
 
 export default {
@@ -8,15 +8,13 @@ export default {
 }
 
 export const Default = {
-    render: () => {
+    render: function Render () {
 
         const [value, setValue] = useState('');
 
         function handleInputChangeTypeText(e) {
             setValue(e.target.value)      
         }
-        
-        useEffect(() => console.log(value), [value])
 
         return <FormInput label="Förnamn" type="text" onChange={handleInputChangeTypeText} value={value} />
     }
