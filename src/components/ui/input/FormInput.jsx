@@ -3,19 +3,12 @@ import { useId } from "react";
 
 export default function FormInput({
   type = "text",
-  value,
   label = "Pass label prop",
-  onChange,
+  field
 }) {
   const id = useId();
 
-  if (!onChange) {
-    return <p>onChange-function missing</p>;
-  }
-
-  if (typeof onChange !== "function") {
-    return <p>onChange prop is not of a function</p>;
-  }
+  const { value, error, onChange, onBlur } = field;
 
   return (
     <label htmlFor={id} className={styles.label}>
@@ -26,7 +19,10 @@ export default function FormInput({
         value={value}
         className={styles.input}
         onChange={(e) => onChange(e)}
+        onBlur={onBlur}
+        aria-invalid={Boolean(error)}
       />
+      {error && <small className={styles.error}>{error}</small>}
     </label>
   );
 }
