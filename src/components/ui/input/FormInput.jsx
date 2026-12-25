@@ -1,3 +1,4 @@
+import styles from './FormInput.module.css'
 import { useId } from "react"
 
 export default function FormInput({ label, type, onChange }){
@@ -13,9 +14,9 @@ export default function FormInput({ label, type, onChange }){
 
     
     return(
-        <label htmlFor={id}>
+        <label htmlFor={id} className={styles.label}>
             {label}
-            <input id={id} type={type} onChange={(e) => onChange(e)} />
+            <input id={id} type={type} onChange={(e) => onChange(e)} className={styles.input} />
         </label>
     )
 }
