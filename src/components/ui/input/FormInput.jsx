@@ -1,5 +1,5 @@
 import styles from "./FormInput.module.css";
-import { useId } from "react";
+import { useEffect, useId } from "react";
 
 export default function FormInput({
   type = "text",
@@ -8,20 +8,24 @@ export default function FormInput({
 }) {
   const id = useId();
 
-  const { value, error, onChange, onBlur } = field;
+  const { value, error, onChange, onBlur } = field;  
 
   return (
     <label htmlFor={id} className={styles.label}>
-      {label}
-      <input
-        id={id}
-        type={type}
-        value={value}
-        className={styles.input}
-        onChange={(e) => onChange(e)}
-        onBlur={onBlur}
-        aria-invalid={Boolean(error)}
-      />
+      <span className={styles.field}>
+        <input
+          id={id}
+          type={type}
+          value={value}
+          placeholder=" "
+          className={styles.input}
+          onChange={(e) => onChange(e)}
+          onBlur={onBlur}
+          aria-invalid={Boolean(error)}
+        />
+        <span className={styles.labelText}>{label}</span>
+        <span className={styles.line} />
+      </span>
       {error && <small className={styles.error}>{error}</small>}
     </label>
   );

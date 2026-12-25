@@ -1,30 +1,85 @@
 .label {
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-height: 5rem;
+  max-width: 13rem;
+  font-style: italic;
+}
+
+.field {
+  position: relative;
+  margin-top: 1.5rem;
 }
 
 .input {
-    padding: 0.45rem;
-    border-radius: .5rem;
-    background-color: black;
-    border-width: 1px;
-    caret-color: var(--fontColor-orange);
-    color: var(--fontColor-orange);
-    font-family: serif;
-    font-size: large;
+  display: block;
+  width: 100%;
+  padding: 0.45rem;
+  border-radius: 10px;
+  background: #0f0f0f;
+  box-shadow:
+    inset 5px 5px 10px #060606,
+    inset -5px -5px 10px #181818;
+  border-width: 1px;
+  caret-color: var(--fontColor-orange);
+  color: var(--fontColor-orange);
+  font-family: serif;
+  font-size: large;
+  border: none;
+  font-style: italic;
 }
 
-input:focus {
-  outline: 2px solid var(--fontColor-orange);
-  outline-offset: 1px;
+/* Strecket nedanför ersätter ramen vid fokus */
+.input:focus {
+  outline: none;
+}
+
+/*
+  Labeln som åker upp, från Uiverse.io by foxyyyyyyyyyyyyy - https://uiverse.io/foxyyyyyyyyyyyyy/stupid-firefox-22
+  MIT License, Copyright (c) liyaxu123, liyaxu123 (????), foxyyyyyyyyyyyyy (Fabian)
+*/
+.labelText {
+  position: absolute;
+  top: 50%;
+  left: 0.45rem;
+  transform: translateY(-50%);
+  transform-origin: left;
+  color: var(--fontColor-grey);
+  pointer-events: none;
+  transition: 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  font-size: 1rem;
+}
+
+/* :not(:placeholder-shown) = fältet är ifyllt */
+.input:focus ~ .labelText,
+.input:not(:placeholder-shown) ~ .labelText {
+  color: var(--fontColor-orange);
+  transform: translateY(calc(-50% - 1.9rem)) scale(0.88);
+}
+
+.line {
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+  right: 10px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--fontColor-orange);
+  transform: scaleX(0);
+  transition: 0.3s ease;
+}
+
+.input:focus ~ .line {
+  transform: scaleX(1);
+}
+
+.input[aria-invalid="true"] ~ .line {
+  background: #d32f2f;
+  transform: scaleX(1);
 }
 
 .error {
   color: #d32f2f;
   font-size: 0.85rem;
-}
-
-input[aria-invalid="true"]:focus {
-  outline-color: #d32f2f;
 }
