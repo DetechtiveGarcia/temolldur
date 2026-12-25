@@ -7,4 +7,24 @@
 .input {
     padding: 0.45rem;
     border-radius: .5rem;
+    background-color: black;
+    border-width: 1px;
+    caret-color: var(--fontColor-orange);
+    color: var(--fontColor-orange);
+    font-family: serif;
+    font-size: large;
+}
+
+input:focus {
+  outline: 2px solid var(--fontColor-orange);
+  outline-offset: 1px;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 0.85rem;
+}
+
+input[aria-invalid="true"]:focus {
+  outline-color: #d32f2f;
 }
