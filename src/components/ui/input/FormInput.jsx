@@ -1,22 +1,32 @@
-import styles from './FormInput.module.css'
-import { useId } from "react"
+import styles from "./FormInput.module.css";
+import { useId } from "react";
 
-export default function FormInput({ label, type, onChange }){
-    const id = useId()
-    
-    if(!onChange){
-        return <p>onChange-function missing</p>
-    }
+export default function FormInput({
+  type = "text",
+  value,
+  label = "Pass label prop",
+  onChange,
+}) {
+  const id = useId();
 
-    if(typeof onChange !== 'function'){
-        return <p>onChange prop is not of a function</p>
-    }
+  if (!onChange) {
+    return <p>onChange-function missing</p>;
+  }
 
-    
-    return(
-        <label htmlFor={id} className={styles.label}>
-            {label}
-            <input id={id} type={type} onChange={(e) => onChange(e)} className={styles.input} />
-        </label>
-    )
+  if (typeof onChange !== "function") {
+    return <p>onChange prop is not of a function</p>;
+  }
+
+  return (
+    <label htmlFor={id} className={styles.label}>
+      {label}
+      <input
+        id={id}
+        type={type}
+        value={value}
+        className={styles.input}
+        onChange={(e) => onChange(e)}
+      />
+    </label>
+  );
 }
