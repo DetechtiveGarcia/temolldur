@@ -1,16 +1,37 @@
-# React + Vite
+# Temolldur 🎶
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ett projekt som redan är uppe och kör, byggt en gång till från grunden.
 
-Currently, two official plugins are available:
+Originalet består av **GigBookingClient** och **GigBookingApi**. Här gör jag om **frontend-delen**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Varför?
 
-## React Compiler
+- 🧱 **Bottoms up istället för top down:** små komponenter först, hela sidor sen.
+- 📖 **Lära mig Storybook:** varje komponent byggs och testas för sig.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the ESLint configuration
+| Del | Verktyg |
+| --- | --- |
+| UI | React 19 |
+| Byggverktyg | Vite |
+| Komponenter | Storybook |
+| Styling | CSS Modules |
+| Kodkvalitet | ESLint |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Kom igång
+
+```bash
+npm install
+```
+
+| Kommando | Vad händer? |
+| --- | --- |
+| `npm run dev` | Startar sidan |
+| `npm run storybook` | Öppnar Storybook på port 6006 |
+| `npm run build` | Bygger för produktion |
+| `npm run lint` | Kollar koden |
+
+## Status
+
+🚧 Under uppbyggnad, en komponent i taget.
