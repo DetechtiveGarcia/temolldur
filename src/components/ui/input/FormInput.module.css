@@ -1,0 +1,10 @@
+.label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.input {
+    padding: 0.45rem;
+    border-radius: .5rem;
+}
