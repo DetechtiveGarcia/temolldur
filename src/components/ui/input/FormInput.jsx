@@ -1,6 +1,7 @@
 import { useId } from "react"
 
 export default function FormInput({ label, type, onChange }){
+    const id = useId()
     
     if(!onChange){
         return <p>onChange-function missing</p>
@@ -10,12 +11,11 @@ export default function FormInput({ label, type, onChange }){
         return <p>onChange prop is not of a function</p>
     }
 
-    const id = useId()
     
     return(
         <label htmlFor={id}>
             {label}
-            <input type={type} />
+            <input id={id} type={type} onChange={(e) => onChange(e)} />
         </label>
     )
 }
