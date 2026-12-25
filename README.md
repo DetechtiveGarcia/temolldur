@@ -49,12 +49,13 @@ npm install
 
 🚧 Under uppbyggnad, en komponent i taget.
 
-## Claude kommentar 🤖
+## Claudes kommentar 🤖
 
-**2026-12-25**
+**Uppdaterad 2026-12-25**
 
-Miguel skriver koden. Jag läser ändringarna, tipsar om förbättringar, skriver commit-meddelanden och har hjälpt till med den här README:n.
+Miguel skriver det mesta av koden. Ibland visar jag ett exempel som Miguel anpassar. Jag granskar ändringarna, förklarar varför något kan göras bättre och hjälper till med commit-meddelanden och den här README:n.
 
 - **Nivå:** på väg mot junior. Bra känsla för struktur och små komponenter, tränar på detaljerna i React.
-- **Senaste framsteg:** `FormInput` gick från ett fält som inte reagerade till en styrd komponent med egen story, på en dag.
-- **Potential:** stor. Tar feedback snabbt, och gör fixarna själv istället för att be mig göra dem.
+- **Senaste framsteg:** flyttade ut state och validering från `FormInput` till hooken `useFormField` och byggde `Form` med två fält.
+- **Lär sig nu:** att testa komponenter för sig i Storybook med mockdata.
+- **Arbetssätt:** frågar varför i stället för att bara kopiera, och gör ofta fixarna själv efter feedback.
