@@ -2,7 +2,20 @@
 
 Ett projekt som redan är uppe och kör, byggt en gång till från grunden.
 
-Originalet består av **GigBookingClient** och **GigBookingApi**. Här gör jag om **frontend-delen**.
+Här gör jag om **frontend-delen**. Originalet hittar du här:
+
+- 🌍 **Hemsida:** [temolldur.se](https://temolldur.se/)
+- 🎨 **Frontend:** [GigBookingClient](https://github.com/DetechtiveGarcia/GigBookingClient)
+- ⚙️ **Backend:** [GigBookingApi](https://github.com/DetechtiveGarcia/GigBookingApi)
+
+## Vad är Temolldur?
+
+Gitarr, rapp och sång från en hemmastudio. På hemsidan kan du:
+
+- 🎧 **Lyssna** på musiken och kolla in de tre albumen
+- 🎸 **Boka gitarrlektioner**, för nybörjare och dig som vill ta nästa steg
+- 🎤 **Boka livespelningar** till barer, fester, festivaler och företagsevent
+- 📅 **Välja datum** i bokningskalendern
 
 ## Varför?
 
