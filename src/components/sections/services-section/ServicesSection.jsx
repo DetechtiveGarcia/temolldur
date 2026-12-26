@@ -2,7 +2,7 @@ import styles from "./ServicesSection.module.css";
 
 export default function ServicesSection() {
   return (
-    <section id="services" className={styles}>
+    <section id="services" className={styles.servicesSection}>
       <p>Tjänster</p>
       <p>Lektioner & live.</p>
       <p>Endast i Stockholm</p>

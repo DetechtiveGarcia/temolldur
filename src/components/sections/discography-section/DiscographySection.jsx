@@ -2,7 +2,7 @@ import styles from "./DiscographySection.module.css";
 
 export default function DiscographySection() {
   return (
-    <section id="discography" className={styles}>
+    <section id="discography" className={styles.discographySection}>
       <span>Diskografi</span>
       <h2>Ett decenium med sex strängar</h2>
       <p>

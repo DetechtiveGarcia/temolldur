@@ -2,7 +2,7 @@ import styles from './ListenSection.module.css';
 
 export default function ListenSection(){
     return(
-        <section id="listen" className={styles}>
+        <section id="listen" className={styles.listenSection}>
             <p>Nu spelas</p>
             <h2>Kärleks-album</h2>
             <p>Ett album dedikerat med kärlek</p>
