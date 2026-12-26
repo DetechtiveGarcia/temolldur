@@ -1,5 +1,5 @@
 import styles from "./FormInput.module.css";
-import { useEffect, useId } from "react";
+import { useId } from "react";
 
 export default function FormInput({
   type = "text",
