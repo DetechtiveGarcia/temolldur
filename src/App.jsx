@@ -1,4 +1,4 @@
-import "./App.module.css";
+import "./App.css";
 import { Link } from "@/components/ui/link";
 import { Logo } from "@/components/ui/logo";
 import {
