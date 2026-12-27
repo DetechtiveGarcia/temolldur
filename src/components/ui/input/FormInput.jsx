@@ -4,11 +4,16 @@ import { useId } from "react";
 export default function FormInput({
   type = "text",
   label = "Pass label prop",
-  field
+  field,
 }) {
   const id = useId();
+  
+  if (!field) {
+    console.error("FormInput.jsx: check field prop.");
+    return;
+  }
 
-  const { value, error, onChange, onBlur } = field;  
+  const { value, error, onChange, onBlur } = field;
 
   return (
     <label htmlFor={id} className={styles.label}>
